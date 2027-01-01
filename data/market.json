@@ -1,16 +1,15 @@
 {
- "generated_at": "2026-12-31T19:01:44+00:00",
+ "generated_at": "2027-01-01T19:04:11+00:00",
  "markets": [
   {
    "id": "nifty",
    "name": "Nifty 50",
-   "price": 25078.65,
-   "change_1d": -0.8,
-   "change_1m": -4.1,
-   "change_1y": -4.0,
+   "price": 25309.9,
+   "change_1d": 0.9,
+   "change_1m": -2.3,
+   "change_1y": -3.2,
    "above_200dma": true,
    "spark": [
-    25387.4,
     25227.95,
     25514.3,
     25800.6,
@@ -39,19 +38,19 @@
     25280.4,
     25390.65,
     25274.85,
-    25078.65
+    25078.65,
+    25309.9
    ]
   },
   {
    "id": "sensex",
    "name": "Sensex",
-   "price": 81546.42,
-   "change_1d": -0.8,
-   "change_1m": -4.1,
-   "change_1y": -4.3,
+   "price": 82249.19,
+   "change_1d": 0.9,
+   "change_1m": -2.6,
+   "change_1y": -3.5,
    "above_200dma": true,
    "spark": [
-    82532.19,
     82031.81,
     83021.75,
     83919.71,
@@ -80,19 +79,19 @@
     82179.2,
     82519.08,
     82181.98,
-    81546.42
+    81546.42,
+    82249.19
    ]
   },
   {
    "id": "banknifty",
    "name": "Bank Nifty",
-   "price": 62653.45,
-   "change_1d": -0.3,
-   "change_1m": -3.3,
-   "change_1y": 5.2,
+   "price": 62959.55,
+   "change_1d": 0.5,
+   "change_1m": -1.9,
+   "change_1y": 5.4,
    "above_200dma": true,
    "spark": [
-    62273.25,
     62038.65,
     63063.0,
     64635.2,
@@ -121,19 +120,19 @@
     62977.1,
     63391.75,
     62849.75,
-    62653.45
+    62653.45,
+    62959.55
    ]
   },
   {
    "id": "gold",
    "name": "Gold (GOLDBEES ETF)",
-   "price": 101.05,
-   "change_1d": -1.4,
-   "change_1m": -2.6,
+   "price": 101.44,
+   "change_1d": 0.4,
+   "change_1m": -1.0,
    "change_1y": -8.2,
    "above_200dma": false,
    "spark": [
-    110.06,
     109.92,
     107.85,
     106.3,
@@ -162,19 +161,19 @@
     102.81,
     102.11,
     102.52,
-    101.05
+    101.05,
+    101.44
    ]
   },
   {
    "id": "silver",
    "name": "Silver (SILVERBEES ETF)",
-   "price": 137.59,
-   "change_1d": -3.1,
-   "change_1m": -6.7,
-   "change_1y": -36.1,
+   "price": 140.46,
+   "change_1d": 2.1,
+   "change_1m": -3.0,
+   "change_1y": -34.7,
    "above_200dma": false,
    "spark": [
-    160.61,
     160.75,
     155.75,
     152.81,
@@ -203,19 +202,19 @@
     141.05,
     139.22,
     142.01,
-    137.59
+    137.59,
+    140.46
    ]
   },
   {
    "id": "vix",
    "name": "India VIX",
-   "price": 13.39,
-   "change_1d": 2.2,
-   "change_1m": -17.1,
-   "change_1y": 41.2,
+   "price": 13.37,
+   "change_1d": -0.1,
+   "change_1m": -15.2,
+   "change_1y": 41.5,
    "above_200dma": false,
    "spark": [
-    15.52,
     15.57,
     16.11,
     17.32,
@@ -244,15 +243,16 @@
     12.66,
     12.95,
     13.1,
-    13.39
+    13.39,
+    13.37
    ]
   }
  ],
  "signals": {
-  "nifty_pe": 20.65,
+  "nifty_pe": 20.63,
   "valuation": "fair",
   "gold_trend": "down",
-  "vix": 13.39,
+  "vix": 13.37,
   "rate_trend": "neutral"
  },
  "notes": [],
